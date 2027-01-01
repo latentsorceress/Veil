@@ -42,7 +42,7 @@ Veil is licensed under the [GNU General Public License v3.0](LICENSE).
 
 ## Releases
 
-Signed APKs are published under **Deploy → Releases** on GitLab.
+Signed APKs are published under [Releases](https://github.com/latentsorceress/Veil/releases).
 
 ## Support
 
