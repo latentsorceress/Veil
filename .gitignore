@@ -1,0 +1,8 @@
+build/
+.gradle/
+local.properties
+keystore.properties
+release-keys/
+*.apk
+.idea/
+release-keys-ci.jks

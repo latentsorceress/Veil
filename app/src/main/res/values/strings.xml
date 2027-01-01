@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Veil</string>
+
+    <string name="tab_facebook">Facebook</string>
+    <string name="tab_messenger">Messenger</string>
+    <string name="tab_more">More</string>
+    <string name="menu_more">⋮</string>
+    <string name="menu_reload">Reload</string>
+    <string name="menu_open_in_browser">Open current page in browser</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_log_out">Log out &amp; clear all data</string>
+    <string name="toast_cleared">Cleared</string>
+    <string name="toast_page_crashed">Page crashed; restarting</string>
+    <string name="toast_log_in_once">Log in to Facebook here. Messenger uses the same login.</string>
+    <string name="toast_no_app">No app to open that link</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="app_version">Veil %1$s</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="dark_follow_system">Follow system</string>
+    <string name="dark_always_light">Always light</string>
+    <string name="dark_always_dark">Always dark</string>
+    <string name="section_ads">Ads</string>
+    <string name="hide_sponsored">Hide sponsored posts</string>
+    <string name="hide_sponsored_help">Hides posts labelled “Sponsored” in the Facebook feed (English only). Tracker and ad-network requests are always blocked, regardless of this switch.</string>
+    <string name="section_video">Video</string>
+    <string name="prefer_h264">Prefer H.264 video</string>
+    <string name="prefer_h264_help">Asks Facebook and Messenger for H.264 instead of VP9/AV1. Reload the page after changing.</string>
+    <string name="reels_in_facebook">Open Messenger reels in the Facebook tab</string>
+    <string name="reels_in_facebook_help">Tapping a reel in Messenger opens it in the Facebook tab instead of playing inline. Avoids a video crash on some phones’ WebView. Reload Messenger after changing.</string>
+    <string name="section_pictures">Pictures</string>
+    <string name="tap_to_view_image">Tap a picture to view it alone</string>
+    <string name="tap_to_view_image_help">Shows just the photo, full width, with pinch zoom, instead of the viewer with the post on top. Reels, videos and links to other sites are unaffected. Long-press any picture to be asked whether to save it to Pictures/Veil. Reload the page after changing.</string>
+    <string name="save_image_title">Save this picture?</string>
+    <string name="save_image_message">It will be saved to Pictures/Veil.</string>
+    <string name="save">Save</string>
+    <string name="toast_saving_image">Saving image…</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="notifications_switch">System notifications</string>
+    <string name="notifications_help">There is no Google push, so Veil checks Facebook and Messenger in the background and posts a notification for anything new. Best-effort: it depends on the pages’ markup.</string>
+    <string name="notifications_include_messenger">Include Messenger</string>
+    <string name="check_every">Check every</string>
+    <string name="every_minutes">%d minutes</string>
+    <string name="every_hour">1 hour</string>
+    <string name="every_hours">%d hours</string>
+    <string name="check_now">Check now</string>
+    <string name="checking">Checking…</string>
+    <string name="not_checked_yet">Not checked yet.</string>
+    <string name="last_check">Last check: %1$s — %2$s</string>
+    <string name="section_messenger">Messenger</string>
+    <string name="desktop_zoom">Desktop page zoom</string>
+    <string name="zoom_fit">Fit to screen</string>
+    <string name="zoom_percent">%d%%</string>
+    <string name="section_diagnostics">Diagnostics</string>
+    <string name="no_crashes">No crashes recorded.</string>
+    <string name="clear">Clear</string>
+
+    <string name="notif_blocked">blocked in Android’s notification settings for Veil</string>
+    <string name="notif_channel">Activity</string>
+    <string name="notif_sign_in_again">Sign in again to keep getting notifications.</string>
+    <string name="notif_unread_messages">Unread messages</string>
+    <string name="notif_notifications">Unread notifications</string>
+    <string name="notif_n_new">%1$s: %2$d new</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Veil" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#18191A</item>
+        <item name="android:statusBarColor">#18191A</item>
+        <item name="android:navigationBarColor">#242526</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
